@@ -1,0 +1,9 @@
+# Smithery configuration - MCP server catalog entry
+# Server: ccs-verifier-mcp (free, unlimited CCS receipt verification)
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    (config) => ({ "command": "npx", "args": ["-y", "ccs-verifier-mcp"] })

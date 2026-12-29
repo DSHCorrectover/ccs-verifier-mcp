@@ -1,0 +1,40 @@
+name: Integrator intent
+description: You build agent infrastructure and want authorization decisions your customers can verify
+title: "[Integrator]: "
+labels: ["integrator"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest. The conformance path is public: wire the free verifier, replay the pinned receipt vectors offline, pass, and get listed in the AER-1 LISTINGS with your own commit pin and hash lock. No trust in us required. Filling this form tells us who is integrating so we can pin your listing and (optionally) scope a verdicts feed for you.
+  - type: input
+    id: org
+    attributes:
+      label: Organization / project name
+      placeholder: e.g. acme-gateway
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you run?
+      options:
+        - Agent gateway / proxy
+        - Agent runtime / harness
+        - Framework
+        - Marketplace / directory
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: want
+    attributes:
+      label: What are you interested in? (all optional)
+      options:
+        - label: Conformance listing (run the vectors, get listed with your own hash lock)
+        - label: Verdicts feed (daily independently-verifiable verdict stream for your pipeline)
+        - label: Independent audit / engagement (scoped separately, human contact)
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (vectors used, digests, anything public we should pin)

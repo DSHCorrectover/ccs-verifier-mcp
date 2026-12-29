@@ -1,5 +1,7 @@
 # CCS Verifier MCP Server
 
+<p align="center"><img src="assets/social-preview.png" alt="Correctover — independently verifiable verdict data for AI agent actions" width="720"></p>
+
 [![MCP Server](https://glama.ai/mcp/servers/DSHCorrectover/ccs-verifier-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DSHCorrectover/ccs-verifier-mcp)
 
 [**Commercial verification engagements — court-ready dossier**](https://dshcorrectover.github.io/correctover-recovery-admission/services.html) · [**Independent audit & conformance**](https://dshcorrectover.github.io/correctover-recovery-admission/services.html)

@@ -308,3 +308,7 @@ You can copy, modify, distribute and perform the work, even for commercial purpo
 Security that **blocks and gets fixed** is what enterprises pay for; attestations alone are not. Beyond verification, we run a fixed-fee 10-working-day pilot: a fail-closed admission gate (payments, permissions, deletions, deployments, data egress) installed into your agent/MCP stack — self-hosted, signed receipts, human-review queue — with an acceptance report + audit evidence pack (silent pass-through = 0, acceptance-tested).
 
 Contact for formal quote / scoping: **wangguigui@correctover.com**
+
+---
+
+**Want an independent verdict on your agent's actions?** [Open an Audit Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=audit-request.yml) or a [Data Request](https://github.com/DSHCorrectover/agent-audit-hub/issues/new?template=data-request.yml) — offline-replayable evidence packs, no opinions. First-time audit requests are free while the registry is in beta.

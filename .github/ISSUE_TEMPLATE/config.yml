@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Integrator intent (conformance listing / verdicts feed)
+    url: https://github.com/DSHCorrectover/ccs-verifier-mcp/issues/new?template=integrator-intent.yml
+    about: You build a gateway, runtime, framework, or marketplace and want independently verifiable authorization - start here.
+  - name: Commercial engagement (audit, dossier, admission gate)
+    url: https://dshcorrectover.github.io/correctover-recovery-admission/services.html
+    about: Formal quote / scoping - the fastest path to a human.

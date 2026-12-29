@@ -6,6 +6,9 @@
 
 **Free, unlimited CCS receipt verification as a Model Context Protocol server.**
 
+**🔧 Integrators wanted — make your authorization decisions independently verifiable.** We maintain a pinned, offline-replayable conformance path: wire the free verifier, replay the pinned receipt vectors (Zenodo DOI, commit-locked), pass, and get listed in the AER-1 LISTINGS with your own hash lock — no trust in us required. First callers are already on the board: the AER-1 kit corpus (143 vectors / 146 checks, digest-pinned) and MEERISE's practice-receipt check (`contract_review.verification.check`), answered publicly on the issue. → [Read the call and reply on issue #2](https://github.com/DSHCorrectover/ccs-verifier-mcp/issues/2)
+
+
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-blue.svg)](LICENSE)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://modelcontextprotocol.io)
 [![npm version](https://badge.fury.io/js/ccs-verifier-mcp.svg)](https://badge.fury.io/js/ccs-verifier-mcp)
